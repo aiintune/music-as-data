@@ -1,37 +1,15 @@
-# JupyterLite Demo
+# Music as Data: Time Series with Python
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
+Browser notebooks for the free course from [AI in Tune](https://aiintune.com/learn/). Python runs inside your web browser, so there is nothing to install.
 
-JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
+**Start here:** open `01-01-what-is-a-time-series.ipynb` in the file list. Run a cell with **Shift + Enter**, and run the cells in order from the top.
 
-## ✨ Try it in your browser ✨
+Each notebook has a web version of the same lesson at [aiintune.com/learn](https://aiintune.com/learn/).
 
-➡️ **https://jupyterlite.github.io/demo**
+**Data.** The Wikipedia pageview files and the lesson 1.3 practice files are included. Lessons that use the Spotify Dataset need `data.csv` and `data_by_year.csv` from [Kaggle](https://www.kaggle.com/datasets/vatsalmavani/spotify-dataset), which we can't share here. Download them, then drag them onto the file list.
 
-![github-pages](https://user-images.githubusercontent.com/591645/120649478-18258400-c47d-11eb-80e5-185e52ff2702.gif)
+Your work is saved in your browser's storage. To keep a copy, right-click a notebook in the file list and choose **Download**.
 
-## Requirements
-
-JupyterLite is being tested against modern web browsers:
-
-- Firefox 90+
-- Chromium 89+
-
-## Deploy your JupyterLite website on GitHub Pages
-
-Check out the guide on the JupyterLite documentation: https://jupyterlite.readthedocs.io/en/latest/quickstart/deploy.html
-
-## Further Information and Updates
-
-For more info, keep an eye on the JupyterLite documentation:
-
-- How-to Guides: https://jupyterlite.readthedocs.io/en/latest/howto/index.html
-- Reference: https://jupyterlite.readthedocs.io/en/latest/reference/index.html
-
-This template provides the Pyodide kernel (`jupyterlite-pyodide-kernel`), the JavaScript kernel (`jupyterlite-javascript-kernel`), and the p5 kernel (`jupyterlite-p5-kernel`), along with other
-optional utilities and extensions to make the JupyterLite experience more enjoyable. See the
-[`requirements.txt` file](requirements.txt) for a list of all the dependencies provided.
-
-For a template based on the Xeus kernel, see the [`jupyterlite/xeus-python-demo` repository](https://github.com/jupyterlite/xeus-python-demo)
+Questions or corrections: hello@aiintune.com
 
 
